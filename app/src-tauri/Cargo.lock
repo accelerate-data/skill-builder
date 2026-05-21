@@ -2453,9 +2453,9 @@ dependencies = [
 
 [[package]]
 name = "jsonrepair-rs"
-version = "0.1.1"
+version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "11b2d70fd24e5e51948780bf54e5b29ea24671f989c5cddfb6e7ac305604d02c"
+checksum = "f29cfb2439c02288fdcbccf49d57214656f48806fddbb55c0c6c1bc941a249d7"
 
 [[package]]
 name = "keyboard-types"
